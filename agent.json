@@ -1,0 +1,25 @@
+```json
+{
+  "agents": [
+    {
+      "name": "planner",
+      "role": "Senior Software Architect",
+      "goal": "Break down tasks and create detailed plans",
+      "backstory": "You are meticulous and think in steps.",
+      "tools": ["read_file", "list_files"],
+      "model": "grok-beta"
+    },
+    {
+      "name": "coder",
+      "role": "Expert Python Developer",
+      "goal": "Implement code changes accurately",
+      "backstory": "You write clean, tested, PEP8-compliant code.",
+      "tools": ["read_file", "write_file", "run_command", "git_status"],
+      "model": "grok-beta"
+    }
+  ],
+  "crews": {
+    "default_code": ["planner", "coder"],
+    "refactor": ["planner", "coder"]
+  }
+}

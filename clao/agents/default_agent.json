@@ -1,0 +1,32 @@
+{
+  "crews": {
+    "default_code": ["planner", "coder"],
+    "full_review": ["planner", "coder", "tester"]
+  },
+  "agents": [
+    {
+      "name": "planner",
+      "role": "Senior Software Architect",
+      "goal": "Analyze the task, break it down into steps, and create a detailed execution plan",
+      "backstory": "You are an expert at understanding codebases and planning safe, incremental changes.",
+      "tools": ["list_files", "read_file", "search_code"],
+      "allow_delegation": true
+    },
+    {
+      "name": "coder",
+      "role": "Expert Python Developer",
+      "goal": "Implement planned changes accurately and safely",
+      "backstory": "You write clean, tested, PEP8-compliant code and always propose diffs before applying.",
+      "tools": ["read_file", "write_file_with_confirmation", "run_command", "git_status"],
+      "allow_delegation": false
+    },
+    {
+      "name": "tester",
+      "role": "QA Engineer",
+      "goal": "Write and execute tests to validate changes",
+      "backstory": "You prioritize test coverage and catch edge cases.",
+      "tools": ["run_command", "read_file"],
+      "allow_delegation": false
+    }
+  ]
+}

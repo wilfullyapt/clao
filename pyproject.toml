@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clao"
+version = "0.1.0"
+description = "Command Line Agent Orchestrator"
+authors = [{name = "Your Name", email = "you@example.com"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "typer[all]",
+    "crewai>=0.86.0",   # Latest as of Dec 2025
+    "crewai-tools>=0.7.0",
+    "rich",
+    "pydantic"
+]
+
+[project.scripts]
+clao = "clao.cli:app"
